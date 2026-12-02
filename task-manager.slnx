@@ -1,2 +1,4 @@
 <Solution>
+  <Project Path="TaskManager.Cli/TaskManager.Cli.csproj" />
+  <Project Path="TaskManager.Domain/TaskManager.Domain.csproj" />
 </Solution>
